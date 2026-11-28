@@ -78,7 +78,7 @@ http://45.5.59.237:8000/play/a011/index.m3u8
 http://livetv-plus.com:8880/OTlSRkExUVZ3a0gvY3d3azdpd1M2MXIvV2k0b2d3M2lUSStIL01OU0daST0
 
 #EXTINF:-1 tvg-id="ESPN.Sur" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/1280px-ESPN_wordmark.svg.png" group-title="⚽ DEPORTES",ESPN
-http://179.1.139.84:8000/play/a0if/index.m3u8
+http://190.60.39.221:8000/play/a06g/index.m3u8
 http://191.97.14.162:8000/play/a038/index.m3u8
 http://181.225.190.242:8000/play/a01l
 #EXTINF:-1 tvg-id="ESPN.2.Sur.co" tvg-name="ESPN 2" tvg-logo="https://static.wikia.nocookie.net/espn/images/7/79/ESPN2-Logo-D795.png/revision/latest?cb=20130819193813" group-title="⚽ DEPORTES",ESPN 2
@@ -110,7 +110,7 @@ http://38.224.22.255:8000/play/a0bq/index.m3u8
 http://190.108.91.64:8000/play/a0fb/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.Sur" tvg-name="ESPN ARG" group-title="⚽ DEPORTES",ESPN ARG
-http://190.60.39.221:8000/play/a06g/index.m3u8
+http://179.1.139.84:8000/play/a0if/index.m3u8
 http://190.60.60.114:8000/play/a039/index.m3u8
 http://liontv.es:8080/live/WarrenOcampo/wG3SeSq2ge/335366.m3u8
 
@@ -166,7 +166,7 @@ http://181.119.177.253:8000/play/a0ds/index.m3u8
 http://liontv.es:8080/live/Erick23/Sanchez2023/345274.m3u8
 
 #EXTINF:-1 tvg-id="Claro.Sports.co" tvg-name="CLARO SPORT" tvg-logo="https://e7.pngegg.com/pngimages/580/710/png-clipart-logo-claro-sports-graphics-vivo-logo-de-claro-text-logo.png" group-title="⚽ DEPORTES",CLARO SPORT
-http://181.78.50.141:8000/play/a01i/index.m3u8
+http://45.5.117.99:8000/play/a04w/index.m3u8
 http://45.167.1.137:8000/play/a00d
 #EXTINF:-1 tvg-id="Claro.Sports2.co" tvg-name="CLARO SPORT 2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/ClaroSports2.png/revision/latest/scale-to-width-down/250?cb=20210423191014&path-prefix=es" group-title="⚽ DEPORTES",CLARO SPORT 2
 http://186.33.61.182:8000/play/a00u/index.m3u8
@@ -284,11 +284,12 @@ http://209.14.119.178:8000/play/a04h/index.m3u8
 #EXTINF:-1 tvg-id="FX.co" tvg-name="FX HD" group-title="PELICULAS Y SERIES",FX HD
 http://209.14.119.178:8000/play/a01z/index.m3u8
 #EXTINF:-1 tvg-id="Golden.co" tvg-name="GOLDEN" group-title="PELICULAS Y SERIES",GOLDEN
-http://138.94.3.106:8000/play/a00s/index.m3u8
+http://38.199.30.178:8000/play/a0hv/index.m3u8
+http://38.253.117.42:8000/play/a0kn/index.m3u8
 #EXTINF:-1 tvg-id="Golden.Edge.co" tvg-name="GOLDEN EDGE" group-title="PELICULAS Y SERIES",GOLDEN EDGE
-http://138.94.3.106:8000/play/a00n/index.m3u8
+http://38.199.30.178:8000/play/a0p4/index.m3u8
 #EXTINF:-1 tvg-id="Golden.Plus.co" tvg-name="GOLDEN PLUS" group-title="PELICULAS Y SERIES",GOLDEN PLUS
-http://livetv-plus.com:8880/OTlSRkExUVZ3a0gvY3d3azdpd1M2MG5pdENVVnpLUGJlTVJBaU42czlVYz0
+http://38.224.75.203:8000/play/a0n7/index.m3u8
 #EXTINF:-1 tvg-id="HBO.co" tvg-name="HBO" group-title="PELICULAS Y SERIES",HBO
 http://45.167.1.136:8000/play/a00h
 http://38.95.86.27:61400/play/a067/index.m3u8
@@ -358,7 +359,7 @@ http://181.78.8.199:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="Disney.Jr.co" tvg-name="DISNEY JR" group-title="ANIMACIÓN",DISNEY JR
 http://181.78.8.199:8000/play/a084/index.m3u8
 #EXTINF:-1 tvg-id="DREAMWORKS HD.co" tvg-name="DREAMWORKS HD" group-title="ANIMACIÓN",DREAMWORKS HD
-http://186.33.27.9:8000/play/a04e/index.m3u8
+http://209.14.119.178:8000/play/a03b/index.m3u8
 #EXTINF:-1 tvg-id="MAX.Anime.co" tvg-name="MAX ANIME" group-title="ANIMACIÓN",MAX ANIME
 http://138.94.3.106:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="Nick.Jr.co" tvg-name="NICK JR." group-title="ANIMACIÓN",NICK JR.
@@ -442,6 +443,8 @@ http://liontv.es:8080/live/Erick23/Sanchez2023/766990.m3u8
 http://liontv.es:8080/live/Erick23/Sanchez2023/457025.m3u8
 #EXTINF:-1 tvg-id="TheBigBangTheory.co" tvg-name="THE BIG BANG THEORY" group-title="24/7",THE BIG BANG THEORY
 http://liontv.es:8080/live/Erick23/Sanchez2023/762438.m3u8
+
+#EXTINF:-1 tvg-id="DisneyEspn.co" tvg-name="Disney espn" group-title="Eventos",ESPN DISNEY +
 
 === Attack of Titans ===
 #EXTINF:-1 tvg-id="" tvg-name="Ataque a los titanes S01 E01" tvg-logo="https://image.tmdb.org/t/p/original/yFPQ4JhhirnCVe2UIKGMYX7TOGZ.jpg" group-title="ANIME",Ataque a los titanes S01 E01
